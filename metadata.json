@@ -1,0 +1,6 @@
+{
+  "name": "Comfort Business Hub",
+  "description": "Modern, open-source two-sided e-commerce marketplace landing page connecting African and Zimbabwean suppliers, sellers, clients, and buyers directly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
