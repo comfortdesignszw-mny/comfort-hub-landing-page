@@ -3,6 +3,11 @@ import { ArrowRight, ShieldCheck, Store, Zap, Globe2, Code2, ArrowUpRight, Cpu, 
 import { UserRole } from '../types';
 import { COMFORT_APP_URL } from './Navbar';
 
+import discoverPreviewImg from '../assets/images/comfort_discover_preview_1785746203419.jpg';
+import inventoryPreviewImg from '../assets/images/comfort_inventory_preview_1785746221825.jpg';
+import analyticsPreviewImg from '../assets/images/comfort_analytics_preview_1785746234273.jpg';
+import iconLogoImg from '../assets/images/comforthub_icon_logo_1785746271060.jpg';
+
 interface HeroProps {
   onOpenAppDemo?: () => void;
   activeRole: UserRole;
@@ -13,19 +18,19 @@ export const Hero: React.FC<HeroProps> = () => {
   // Software interface preview screenshots & brand assets
   const previewImages = [
     {
-      src: '/src/assets/images/comfort_discover_preview_1785746203419.jpg',
+      src: discoverPreviewImg,
       alt: 'Comfort Business Hub Synchronized Discover UI',
     },
     {
-      src: '/src/assets/images/comfort_inventory_preview_1785746221825.jpg',
+      src: inventoryPreviewImg,
       alt: 'Comfort Business Hub Local Inventory Live UI',
     },
     {
-      src: '/src/assets/images/comfort_analytics_preview_1785746234273.jpg',
+      src: analyticsPreviewImg,
       alt: 'Comfort Business Hub Supply Node Market Trends Analytics UI',
     },
     {
-      src: '/src/assets/images/comforthub_icon_logo_1785746271060.jpg',
+      src: iconLogoImg,
       alt: 'ComfortHub App Icon Logo',
     }
   ];

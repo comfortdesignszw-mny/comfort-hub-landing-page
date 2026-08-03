@@ -1,6 +1,7 @@
 import React from 'react';
 import { Code2, Github, Cpu, ShieldCheck, Terminal, Layers, ArrowUpRight } from 'lucide-react';
 import { COMFORT_APP_URL } from './Navbar';
+import tradeNetworkImg from '../assets/images/comfort_trade_network_1785734363655.jpg';
 
 interface OpenSourceSectionProps {
   onOpenAppDemo?: () => void;
@@ -83,7 +84,7 @@ export const OpenSourceSection: React.FC<OpenSourceSectionProps> = () => {
           <div className="lg:col-span-5 relative rounded-3xl p-3 bg-slate-900 border border-slate-800 shadow-2xl">
             <div className="rounded-2xl overflow-hidden bg-slate-950 aspect-4/3">
               <img
-                src="/src/assets/images/comfort_trade_network_1785734363655.jpg"
+                src={tradeNetworkImg}
                 alt="African Open Source Trade Network"
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
