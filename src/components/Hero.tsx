@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, ShieldCheck, Store, Zap, Globe2, Code2, ArrowUpRight, Cpu, Star, MessageCircle, Wrench, Factory, Tractor } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Store, Zap, Globe2, Code2, ArrowUpRight, Cpu, Star, MessageCircle, Wrench, Factory, Tractor, Play, Youtube } from 'lucide-react';
 import { UserRole } from '../types';
 import { COMFORT_APP_URL } from './Navbar';
 
@@ -33,6 +33,30 @@ export const Hero: React.FC<HeroProps> = () => {
       src: iconLogoImg,
       alt: 'ComfortHub App Icon Logo',
     }
+  ];
+
+  // Dedicated YouTube Tutorial Videos
+  const tutorialVideos = [
+    {
+      id: 'IzOOKDl2bXw',
+      title: 'Overview & Getting Started',
+      url: 'https://youtu.be/IzOOKDl2bXw',
+    },
+    {
+      id: 'pPQckjLqCLk',
+      title: 'Business & Inventory Setup',
+      url: 'https://youtu.be/pPQckjLqCLk',
+    },
+    {
+      id: 'qzIbx_0EaFE',
+      title: 'Synchronized Trade Network',
+      url: 'https://youtu.be/qzIbx_0EaFE',
+    },
+    {
+      id: '7BLvmghY1XM',
+      title: 'Managing Orders & Analytics',
+      url: 'https://youtu.be/7BLvmghY1XM',
+    },
   ];
 
   return (
@@ -189,6 +213,66 @@ export const Hero: React.FC<HeroProps> = () => {
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   referrerPolicy="no-referrer"
                 />
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Dedicated YouTube Video Tutorials Section */}
+        <div className="mt-16 pt-12 border-t border-slate-800/80">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+            <div>
+              <div className="text-xs font-mono uppercase tracking-[0.2em] text-cyan-400 mb-1 flex items-center gap-2">
+                <Youtube className="w-4 h-4 text-red-500" />
+                <span>VIDEO LEARNING HUB</span>
+              </div>
+              <h3 className="text-xl sm:text-2xl font-extrabold text-white">
+                Video Tutorials on how to use Comfort Business Hub
+              </h3>
+            </div>
+            <div className="text-xs font-mono text-slate-400">
+              4 Step-by-Step Guides
+            </div>
+          </div>
+
+          {/* 4 Square Proportional Video Cards */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {tutorialVideos.map((video, idx) => (
+              <div
+                key={idx}
+                className="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden hover:border-cyan-500/50 transition-all duration-300 shadow-2xl flex flex-col justify-between group"
+              >
+                {/* Square Proportional Embed Container */}
+                <div className="relative w-full aspect-square bg-slate-950 overflow-hidden rounded-t-3xl border-b border-slate-800">
+                  <iframe
+                    src={`https://www.youtube-nocookie.com/embed/${video.id}?rel=0&autoplay=0`}
+                    title={video.title}
+                    className="w-full h-full border-0"
+                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                    loading="lazy"
+                  />
+                </div>
+                {/* Title and YouTube Redirect */}
+                <div className="p-4 bg-slate-900 flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-2 overflow-hidden">
+                    <div className="w-7 h-7 rounded-full bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center shrink-0">
+                      <Play className="w-3.5 h-3.5 text-cyan-400 fill-cyan-400/20" />
+                    </div>
+                    <span className="text-xs font-mono font-bold text-slate-200 truncate">
+                      {video.title}
+                    </span>
+                  </div>
+                  <a
+                    href={video.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Open on YouTube"
+                    className="text-slate-400 hover:text-red-400 transition shrink-0 p-1"
+                  >
+                    <ArrowUpRight className="w-4 h-4" />
+                  </a>
+                </div>
               </div>
             ))}
           </div>
