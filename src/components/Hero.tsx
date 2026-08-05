@@ -40,22 +40,22 @@ export const Hero: React.FC<HeroProps> = () => {
     {
       id: 'IzOOKDl2bXw',
       title: 'Overview & Getting Started',
-      url: 'https://youtu.be/IzOOKDl2bXw',
+      url: 'https://youtu.be/1zr1s_tmzaY',
     },
     {
       id: 'pPQckjLqCLk',
       title: 'Business & Inventory Setup',
-      url: 'https://youtu.be/pPQckjLqCLk',
+      url: 'https://youtu.be/H21JD7MBwy4',
     },
     {
       id: 'qzIbx_0EaFE',
-      title: 'Synchronized Trade Network',
-      url: 'https://youtu.be/qzIbx_0EaFE',
+      title: 'Business & Inventory Setup 2',
+      url: 'https://youtu.be/MZJtBM7bFIA',
     },
     {
       id: '7BLvmghY1XM',
-      title: 'Managing Orders & Analytics',
-      url: 'https://youtu.be/7BLvmghY1XM',
+      title: 'Synchronized Trade and Network',
+      url: 'https://youtu.be/enwJ9tR_QzQ',
     },
   ];
 
